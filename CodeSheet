@@ -1,0 +1,6 @@
+Activate venv:
+.\venv\Scripts\Activate.ps1
+
+Activate coda:
+conda create -n deforestation python=3.10 -y
+conda activate deforestation
